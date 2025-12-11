@@ -1,65 +1,245 @@
-import Image from "next/image";
+'use client'
+
+import { Navbar } from '@/components/LPNavbar'
+import { Button } from '@/components/ui/button'
+import { CircleCheck } from 'lucide-react'
+import Image from 'next/image'
 
 export default function Home() {
-  return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+	return (
+		<div>
+			<Navbar />
+			<div className='flex flex-col items-center py-16 px-8 gap-4 bg-[#D6E6F2] relative'>
+				<h1 className='text-4xl sm:text-6xl text-center max-w-2xl'>
+					Powerful Invoicing Platform for Your Business
+				</h1>
+				<p className='text-center max-w-xl'>
+					Our user-friendly invoicing platform designed to revolutionize the way
+					you handle your invoicing tasks with our intuitive interface and
+					powerful features.
+				</p>
+				<Button className='hover:cursor-pointer bg-(--secondary-color) hover:bg-[#5c7ea5]'>
+					Create Invoice
+				</Button>
+				<Image
+					className='xl:absolute xl:left-10 mt-10 xl:mt-0'
+					src='/receipt.svg'
+					alt='Receipt'
+					width={250}
+					height={250}
+				/>
+			</div>
+			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
+				<div className='grid grid-cols-1 md:grid-cols-2 gap-2 bg-(--primary-color) px-8 py-12 w-full'>
+					<div className='flex flex-col gap-6 flex-1'>
+						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
+							Create Invoices In Seconds
+						</h1>
+						<p className='max-w-90 text-gray-400'>
+							Try our platform today and experience the convenience and
+							efficiency of creating invoices in seconds with customizable
+							templates.
+						</p>
+						<Button className='hover:cursor-pointer bg-(--secondary-color) hover:bg-[#5c7ea5] w-fit'>
+							Create Invoice
+						</Button>
+					</div>
+					<div className='flex justify-center w-full flex-1'>
+						<Image
+							src='/document.svg'
+							alt='Document'
+							width={225}
+							height={225}
+						/>
+					</div>
+				</div>
+				<div className='flex mt-8 justify-between flex-wrap gap-1'>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p>Create one or more invoice templates</p>
+					</div>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p>Insert your logo and set payment terms</p>
+					</div>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-60'>
+							Add a standard message or insert more fields
+						</p>
+					</div>
+				</div>
+			</div>
+			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
+				<div className='grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-2 bg-(--primary-color) px-8 py-12 w-full'>
+					<div className='flex justify-center w-full flex-1'>
+						<Image src='/growth.svg' alt='Growth' width={225} height={225} />
+					</div>
+					<div className='flex flex-col gap-6 flex-1'>
+						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
+							Analyze to Grow Your Business
+						</h1>
+						<p className='max-w-90 text-gray-400'>
+							Ensure every incident becomes a learning opportunity. Invify
+							automatically captures your incident activity and include a guide.
+						</p>
+					</div>
+				</div>
+				<div className='flex mt-8 justify-between flex-wrap gap-1'>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-60'>
+							Enjoy track stages and milestone of your deals
+						</p>
+					</div>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-60'>
+							One-click calling, call script and voicemail automation
+						</p>
+					</div>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-60'>
+							Close more deals with single page contact management.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
+				<div className='grid grid-cols-1 lg:grid-cols-2 w-full gap-3'>
+					<div className='flex flex-col gap-6 flex-1 bg-(--primary-color) px-8 py-12'>
+						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
+							Create Customizable Invoices
+						</h1>
+						<p className='max-w-90 text-gray-400'>
+							Design your invoices to match your brand color style and making
+							you look like the professional you are.
+						</p>
+						<div className='flex justify-center w-full flex-1'>
+							<Image
+								src='/customizable.svg'
+								alt='Customizable'
+								width={225}
+								height={225}
+							/>
+						</div>
+					</div>
+					<div className='flex flex-col gap-6 flex-1 bg-(--primary-color) px-8 py-12'>
+						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
+							Real-Time Invoice Status Tracking
+						</h1>
+						<p className='max-w-90 text-gray-400'>
+							Keep track of your invoices statuses in real-time so you can
+							manage your finances more effectively.
+						</p>
+						<div className='flex justify-center w-full flex-1'>
+							<Image
+								src='/progress.svg'
+								alt='Progress'
+								width={225}
+								height={225}
+							/>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
+				<div className='grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-2 bg-(--primary-color) px-8 py-12 w-full'>
+					<div className='flex justify-center w-full flex-1'>
+						<Image src='/submit.svg' alt='Submit' width={225} height={225} />
+					</div>
+					<div className='flex flex-col gap-6 flex-1'>
+						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
+							Submit Invoice Requests
+						</h1>
+						<p className='max-w-90 text-gray-400'>
+							Experience the speed and efficiency of submitting invoice requests
+							in seconds with our user-friendly platform.
+						</p>
+					</div>
+				</div>
+				<div className='flex mt-8 justify-between flex-wrap gap-1'>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-65'>
+							Makes it easy to access and track your payment statuses.
+						</p>
+					</div>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-60'>
+							Enhance professionalism and build trust with your clients.
+						</p>
+					</div>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-60'>
+							Remind and make sure your clients never miss a deadline.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
+				<div className='grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-2 bg-(--primary-color) px-8 py-12 w-full'>
+					<div className='flex flex-col gap-6 flex-1'>
+						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
+							Never Miss an Invoice with Helpful Reminders
+						</h1>
+						<p className='max-w-90 text-gray-400'>
+							Get notified when clients view your invoices. Set up automatic
+							reminders to stop chasing unpaid invoices.
+						</p>
+					</div>
+					<div className='flex justify-center w-full flex-1'>
+						<Image
+							src='/reminder.svg'
+							alt='Reminder'
+							width={225}
+							height={225}
+						/>
+					</div>
+				</div>
+				<div className='flex mt-8 justify-between flex-wrap gap-1'>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-65'>
+							Choose how often you want reminders emailed
+						</p>
+					</div>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-60'>
+							Remind customers before or after the payment due date
+						</p>
+					</div>
+					<div className='flex gap-3'>
+						<CircleCheck fill='#769FCD' color='white' />
+						<p className='max-w-60'>
+							Implementing a fair and transparent late fee policy.
+						</p>
+					</div>
+				</div>
+			</div>
+			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
+				<div className='grid grid-cols-1 md:grid-cols-2 bg-(--primary-color) px-8 py-12 w-full gap-8 md:gap-32'>
+					<div className='flex justify-center w-full flex-1'>
+						<Image src='/add_notes.svg' alt='Start' width={225} height={225} />
+					</div>
+					<div className='flex flex-col gap-6 flex-1 justify-center'>
+						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
+							Get Started with Invify
+						</h1>
+						<p className='max-w-90 text-gray-400'>
+							Join the 500,000+ small businesses using Invify to run their
+							business their way.
+						</p>
+						<Button className='hover:cursor-pointer bg-(--secondary-color) hover:bg-[#5c7ea5] w-fit'>
+							Try it Free
+						</Button>
+					</div>
+				</div>
+			</div>
+		</div>
+	)
 }
