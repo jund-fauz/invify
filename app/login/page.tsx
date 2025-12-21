@@ -127,7 +127,7 @@ export default function Login() {
 									<button
 										type='button'
 										onClick={() => setShowPassword(!showPassword)}
-										className='absolute right-3 top-1/2 -translate-y-1/2 hover:cursor-pointer'
+										className='absolute right-3 top-1/2 -translate-y-1/2'
 										style={{ color: 'var(--primary-color)' }}
 									>
 										{showPassword ? <EyeOff size={20} /> : <Eye size={20} />}

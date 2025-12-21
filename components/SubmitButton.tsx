@@ -10,7 +10,7 @@ export function SubmitButton({ children }: { children: ReactNode }) {
 		<Button
 			type='submit'
 			disabled={pending}
-			className='w-full py-3 rounded-lg text-white transition-all hover:opacity-90 hover:cursor-pointer'
+			className='w-full py-3 rounded-lg text-white transition-all hover:opacity-90'
 			style={{ backgroundColor: 'var(--primary-color)' }}
 		>
 			{pending ? (

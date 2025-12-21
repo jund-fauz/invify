@@ -18,7 +18,7 @@ export default function Home() {
 					you handle your invoicing tasks with our intuitive interface and
 					powerful features.
 				</p>
-				<Button className='hover:cursor-pointer bg-(--secondary-color) hover:bg-[#5c7ea5]'>
+				<Button className='bg-(--primary-color) hover:bg-[#5c7ea5]'>
 					Create Invoice
 				</Button>
 				<Image
@@ -30,7 +30,7 @@ export default function Home() {
 				/>
 			</div>
 			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
-				<div className='grid grid-cols-1 md:grid-cols-2 gap-2 bg-(--primary-color) px-8 py-12 w-full'>
+				<div className='grid grid-cols-1 md:grid-cols-2 gap-2 bg-(--secondary-color) px-8 py-12 w-full'>
 					<div className='flex flex-col gap-6 flex-1'>
 						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
 							Create Invoices In Seconds
@@ -40,7 +40,7 @@ export default function Home() {
 							efficiency of creating invoices in seconds with customizable
 							templates.
 						</p>
-						<Button className='hover:cursor-pointer bg-(--secondary-color) hover:bg-[#5c7ea5] w-fit'>
+						<Button className='bg-(--primary-color) hover:bg-[#5c7ea5] w-fit'>
 							Create Invoice
 						</Button>
 					</div>
@@ -71,7 +71,7 @@ export default function Home() {
 				</div>
 			</div>
 			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
-				<div className='grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-2 bg-(--primary-color) px-8 py-12 w-full'>
+				<div className='grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-2 bg-(--secondary-color) px-8 py-12 w-full'>
 					<div className='flex justify-center w-full flex-1'>
 						<Image src='/growth.svg' alt='Growth' width={225} height={225} />
 					</div>
@@ -108,7 +108,7 @@ export default function Home() {
 			</div>
 			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
 				<div className='grid grid-cols-1 lg:grid-cols-2 w-full gap-3'>
-					<div className='flex flex-col gap-6 flex-1 bg-(--primary-color) px-8 py-12'>
+					<div className='flex flex-col gap-6 flex-1 bg-(--secondary-color) px-8 py-12'>
 						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
 							Create Customizable Invoices
 						</h1>
@@ -125,7 +125,7 @@ export default function Home() {
 							/>
 						</div>
 					</div>
-					<div className='flex flex-col gap-6 flex-1 bg-(--primary-color) px-8 py-12'>
+					<div className='flex flex-col gap-6 flex-1 bg-(--secondary-color) px-8 py-12'>
 						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
 							Real-Time Invoice Status Tracking
 						</h1>
@@ -145,7 +145,7 @@ export default function Home() {
 				</div>
 			</div>
 			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
-				<div className='grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-2 bg-(--primary-color) px-8 py-12 w-full'>
+				<div className='grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-2 bg-(--secondary-color) px-8 py-12 w-full'>
 					<div className='flex justify-center w-full flex-1'>
 						<Image src='/submit.svg' alt='Submit' width={225} height={225} />
 					</div>
@@ -181,7 +181,7 @@ export default function Home() {
 				</div>
 			</div>
 			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
-				<div className='grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-2 bg-(--primary-color) px-8 py-12 w-full'>
+				<div className='grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-2 bg-(--secondary-color) px-8 py-12 w-full'>
 					<div className='flex flex-col gap-6 flex-1'>
 						<h1 className='text-3xl sm:text-5xl max-w-100 font-medium'>
 							Never Miss an Invoice with Helpful Reminders
@@ -222,7 +222,7 @@ export default function Home() {
 				</div>
 			</div>
 			<div className='sm:m-16 bg-white p-12 shadow-2xl'>
-				<div className='grid grid-cols-1 md:grid-cols-2 bg-(--primary-color) px-8 py-12 w-full gap-8 md:gap-32'>
+				<div className='grid grid-cols-1 md:grid-cols-2 bg-(--secondary-color) px-8 py-12 w-full gap-8 md:gap-32'>
 					<div className='flex justify-center w-full flex-1'>
 						<Image src='/add_notes.svg' alt='Start' width={225} height={225} />
 					</div>
@@ -234,7 +234,7 @@ export default function Home() {
 							Join the 500,000+ small businesses using Invify to run their
 							business their way.
 						</p>
-						<Button className='hover:cursor-pointer bg-(--secondary-color) hover:bg-[#5c7ea5] w-fit'>
+						<Button className='bg-(--primary-color) hover:bg-[#5c7ea5] w-fit'>
 							Try it Free
 						</Button>
 					</div>
