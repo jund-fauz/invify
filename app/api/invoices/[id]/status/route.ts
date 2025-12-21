@@ -32,7 +32,7 @@ function extractId(req: Request, params?: { id?: string } | null) {
   return null;
 }
 
-export async function PATCH(req: Request, { params }: { params?: { id?: string } } = {}) {
+export async function PATCH(req: Request, { params }: { params?: Promise<{ id?: string }> } = {}) {
   try {
     // parse body safely
     let body: any = {};
@@ -42,7 +42,7 @@ export async function PATCH(req: Request, { params }: { params?: { id?: string }
       body = {};
     }
 
-    const id = extractId(req, params) ?? body.id ?? null;
+    const id = extractId(req, await params) ?? body.id ?? null;
     if (!id) {
       console.error("PATCH /api/invoices/:id/status - no id found (url, params, body)", {
         url: req.url,

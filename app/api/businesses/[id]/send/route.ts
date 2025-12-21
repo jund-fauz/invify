@@ -22,14 +22,14 @@ function getSupabase() {
   return createClient(SUPABASE_URL, SUPABASE_SERVICE_ROLE, { auth: { persistSession: false } });
 }
 
-export async function POST(req: Request, { params }: { params: { id: string } }) {
+export async function POST(req: Request, { params }: { params: Promise<{ id: string }> }) {
   try {
     if (!SENDGRID_API_KEY) {
       console.error("Missing SENDGRID_API_KEY");
       return NextResponse.json({ error: "Missing sendgrid key" }, { status: 500 });
     }
 
-    const id = params?.id;
+    const { id } = await params;
     if (!id) return NextResponse.json({ error: "Missing id" }, { status: 400 });
 
     const body = await req.json();

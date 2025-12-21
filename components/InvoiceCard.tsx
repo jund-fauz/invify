@@ -34,7 +34,7 @@ export const InvoiceCard = ({ invoice, onToggleStatus }: Props) => {
 
   const invoiceNumber = invoice.invoice_number ?? invoice.invoiceNumber ?? id ?? "-";
   const total = Number(invoice.total ?? invoice.total_amount ?? invoice.totalAmount ?? 0);
-  const issueDate = invoice.issue_date ? new Date(invoice.issue_date).toLocaleDateString("id-ID") : "-";
+  const issueDate = invoice.issue_date ? invoice.issue_date : "-";
 
   const getStatusColor = (status: string) => {
     switch (status) {

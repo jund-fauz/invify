@@ -41,9 +41,9 @@ function isProbablyUuid(v?: string) {
   );
 }
 
-export async function GET(req: Request, context?: { params?: { id?: string } }) {
+export async function GET(req: Request, context?: { params?: Promise<{ id?: string }> }) {
   try {
-    const id = extractIdFromRequest(req, context?.params);
+    const id = extractIdFromRequest(req, await context?.params);
 
     if (!id) {
       return NextResponse.json({ error: "Missing id" }, { status: 400 });
