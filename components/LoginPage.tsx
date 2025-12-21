@@ -1,13 +1,14 @@
 'use client'
 
 import { login } from '@/app/login/action'
-import { Mail, EyeOff, Eye, Link, Lock } from 'lucide-react'
+import { Mail, EyeOff, Eye, Lock } from 'lucide-react'
 import { useSearchParams, redirect } from 'next/navigation'
 import { useState, useActionState, useEffect } from 'react'
 import { toast, Toaster } from 'sonner'
 import { SubmitButton } from './SubmitButton'
 import { Input } from './ui/input'
 import Form from 'next/form'
+import Link from 'next/link'
 
 export function LoginPage() {
 	const [showPassword, setShowPassword] = useState(false)
