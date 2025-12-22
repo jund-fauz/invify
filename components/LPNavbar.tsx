@@ -16,7 +16,7 @@ export function Navbar() {
 
 	return (
 		<div className='flex justify-between py-2 px-3 items-center'>
-			<div className='flex items-center gap-4'>
+			<div className='flex items-center gap-4 text-white'>
 				<div className='flex items-center'>
 					<img src='/logo.png' alt='Logo' className='w-10' />
 					<h1>Invify</h1>
