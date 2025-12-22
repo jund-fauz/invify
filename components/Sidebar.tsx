@@ -9,7 +9,6 @@ import { useBusinessContext } from '@/context/BusinessContext'
 import { Button } from './ui/button'
 import {
 	LogOut,
-	FileText,
 	Package,
 	Users,
 	Building2,
@@ -34,7 +33,6 @@ import {
 	SidebarMenuButton,
 	SidebarMenuItem,
 	SidebarSeparator,
-	useSidebar,
 } from './ui/sidebar'
 
 export function Sidebar() {
@@ -64,8 +62,8 @@ export function Sidebar() {
 			{/* Header - Logo & Branding */}
 			<SidebarHeader className='pb-4'>
 				<div className='flex items-center gap-2 mb-2'>
-					<div className='w-8 h-8 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center shrink-0'>
-						<FileText className='w-5 h-5 text-white' />
+					<div className='w-8 h-8 flex items-center justify-center shrink-0'>
+						<img src='/logo.png' alt='Logo' className='w-10' />
 					</div>
 					<div className='flex flex-col min-w-0'>
 						<h2 className='text-lg font-bold text-sidebar-foreground truncate'>

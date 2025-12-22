@@ -8,20 +8,21 @@ import { ChevronUp, ChevronDown } from 'lucide-react'
 import { Button } from './ui/button'
 import { useState } from 'react'
 import Link from 'next/link'
+import { SidebarTrigger } from './ui/sidebar'
 
 export function Navbar() {
 	const [resourceOpen, setResourceOpen] = useState(false)
 	const [featuresOpen, setFeaturesOpen] = useState(false)
 
 	return (
-		<div className='flex justify-between py-2 px-3'>
+		<div className='flex justify-between py-2 px-3 items-center'>
 			<div className='flex items-center gap-4'>
 				<div className='flex items-center'>
 					<img src='/logo.png' alt='Logo' className='w-10' />
 					<h1>Invify</h1>
 				</div>
 				<DropdownMenu open={resourceOpen} onOpenChange={setResourceOpen}>
-					<DropdownMenuTrigger asChild>
+					<DropdownMenuTrigger asChild className='hidden md:flex'>
 						<div
 							onMouseEnter={() => setResourceOpen(true)}
 							onMouseOut={() => setResourceOpen(false)}
@@ -41,7 +42,7 @@ export function Navbar() {
 					</DropdownMenuContent>
 				</DropdownMenu>
 				<DropdownMenu open={featuresOpen} onOpenChange={setFeaturesOpen}>
-					<DropdownMenuTrigger asChild>
+					<DropdownMenuTrigger asChild className='hidden md:flex'>
 						<div
 							onMouseEnter={() => setFeaturesOpen(true)}
 							onMouseOut={() => setFeaturesOpen(false)}
@@ -63,16 +64,19 @@ export function Navbar() {
 						<DropdownMenuItem>Time Tracking</DropdownMenuItem>
 					</DropdownMenuContent>
 				</DropdownMenu>
-				<h1>Pricing</h1>
+				<h1 className='hidden md:block'>Pricing</h1>
 			</div>
-			<div className='flex gap-3'>
+			<div className='gap-3 md:flex hidden'>
 				<Link href='/login'>
 					<Button variant='outline' className='hover:cursor-pointer'>
 						Login
 					</Button>
 				</Link>
-				<Button className='hover:cursor-pointer'>Try it Free</Button>
+				<Button className='hover:cursor-pointer bg-(--secondary-color) text-slate-900 hover:bg-[#c7fdfd]'>
+					Try it Free
+				</Button>
 			</div>
+			<SidebarTrigger className='md:hidden' />
 		</div>
 	)
 }

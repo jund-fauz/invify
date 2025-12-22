@@ -168,7 +168,7 @@ export default function CustomersPage() {
 	return (
 		<div className='flex-1 p-8 space-y-8 bg-(--secondary-color)'>
 			{/* Header */}
-			<div className='flex items-center justify-between'>
+			<div className='flex items-center justify-between flex-wrap gap-2'>
 				<div>
 					<h1 className='text-4xl font-bold text-neutral-900 dark:text-neutral-50'>
 						Customers

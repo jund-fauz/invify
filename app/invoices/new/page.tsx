@@ -288,7 +288,7 @@ export default function NewInvoicePage() {
 	return (
 		<div className='p-8 max-w-6xl mx-auto space-y-8'>
 			{/* Header */}
-			<div className='flex items-center justify-between'>
+			<div className='flex items-center justify-between flex-wrap gap-6'>
 				<div>
 					<div className='flex items-center gap-3 mb-2'>
 						<div className='w-10 h-10 bg-linear-to-br from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center'>
@@ -298,8 +298,9 @@ export default function NewInvoicePage() {
 							Create Invoice
 						</h1>
 					</div>
-					<p className='text-neutral-600 dark:text-neutral-400'>
-						Business: <span className='font-semibold text-neutral-900 dark:text-neutral-50'>
+					<p className='text-neutral-600 dark:text-neutral-400 flex flex-wrap gap-1'>
+						Business:{' '}
+						<span className='font-semibold text-neutral-900 dark:text-neutral-50'>
 							{currentBusiness.name}
 						</span>
 					</p>
@@ -308,7 +309,7 @@ export default function NewInvoicePage() {
 					<p className='text-xs text-neutral-600 dark:text-neutral-400 mb-1'>
 						Invoice Number
 					</p>
-					<p className='font-mono font-bold text-lg text-neutral-900 dark:text-neutral-50'>
+					<p className='font-mono font-bold text-lg text-neutral-900 dark:text-neutral-50 truncate'>
 						{invoice.invoiceNumber}
 					</p>
 				</div>
@@ -353,7 +354,7 @@ export default function NewInvoicePage() {
 			</Card>
 
 			{/* Footer Navigation */}
-			<div className='flex justify-between items-center bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-lg p-4'>
+			<div className='flex flex-wrap gap-2 justify-between items-center bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-lg p-4'>
 				<Button
 					variant='outline'
 					onClick={() => {
@@ -363,13 +364,13 @@ export default function NewInvoicePage() {
 							goPrev()
 						}
 					}}
-					className='gap-2'
+					className={`gap-2${step >= 4 && ' w-full md:w-fit'}`}
 				>
 					<ChevronLeft className='w-4 h-4' />
 					{step === 1 ? 'Cancel' : 'Back'}
 				</Button>
 
-				<div className='space-x-3 flex items-center'>
+				<div className='space-x-3 flex items-center flex-wrap gap-2'>
 					{step < 4 && (
 						<Button
 							onClick={goNext}
@@ -389,13 +390,13 @@ export default function NewInvoicePage() {
 									invoiceNumber={invoice.invoiceNumber}
 									method='pdf'
 									redirectToDashboard={true}
-									className='gap-2'
+									className='gap-2 w-full md:w-fit'
 								/>
 							) : (
 								<Button
 									onClick={handleSaveAndDownload}
 									disabled={saving}
-									className='bg-emerald-600 hover:bg-emerald-700 text-white gap-2'
+									className='bg-emerald-600 hover:bg-emerald-700 text-white gap-2 w-full md:w-fit'
 								>
 									<Download className='w-4 h-4' />
 									{saving ? 'Downloading...' : 'Save & Download'}
@@ -404,7 +405,7 @@ export default function NewInvoicePage() {
 
 							<Button
 								onClick={handleSaveDraft}
-								className='bg-blue-600 hover:bg-blue-700 text-white gap-2'
+								className='bg-blue-600 hover:bg-blue-700 text-white gap-2 w-full md:w-fit'
 								disabled={saving}
 							>
 								<Save className='w-4 h-4' />
@@ -412,6 +413,7 @@ export default function NewInvoicePage() {
 							</Button>
 
 							<Button
+							className='w-full md:w-fit'
 								variant='outline'
 								onClick={() => router.push('/dashboard')}
 							>
